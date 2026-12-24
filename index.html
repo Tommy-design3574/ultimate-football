@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#071b16">
+  <title>ULTIMATE FOOTBALL — Mobile Prototype</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">UF</span><span>ULTIMATE <b>FOOTBALL</b></span></div>
+      <div class="prototype-tag">MOBILE PROTOTYPE</div>
+    </header>
+
+    <section class="match-shell">
+      <div class="scoreboard">
+        <div class="team"><span class="crest blue">U</span><span>UNITED</span></div>
+        <div class="score"><strong id="homeScore">0</strong><small>:</small><strong id="awayScore">0</strong></div>
+        <div class="team away"><span>RANGERS</span><span class="crest red">R</span></div>
+        <div class="match-clock" id="clock">00:00</div>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="pitch" aria-label="Football match field"></canvas>
+        <div class="toast" id="toast">KICK OFF!</div>
+        <div class="pause-overlay hidden" id="pauseOverlay">
+          <div class="pause-card">
+            <h2>MATCH PAUSED</h2>
+            <p>Take a breath. The match is waiting.</p>
+            <button id="resumeBtn">RESUME MATCH</button>
+            <button class="secondary" id="restartBtn">RESTART MATCH</button>
+          </div>
+        </div>
+        <div class="goal-overlay hidden" id="goalOverlay">
+          <div class="goal-card"><span>GOAL!</span><small id="goalText">UNITED SCORES</small></div>
+        </div>
+      </div>
+      <div class="match-actions">
+        <span class="live-dot"></span><span id="status">MATCH IN PROGRESS</span>
+        <button id="pauseBtn" class="pause-btn">Ⅱ PAUSE</button>
+      </div>
+    </section>
+
+    <section class="controls">
+      <div class="movement">
+        <div class="control-label">MOVE</div>
+        <div class="joystick" id="joystick"><div class="stick" id="stick"></div></div>
+      </div>
+      <div class="hint">Move your player to control the ball. Pass to a teammate or shoot towards the opponent's goal.</div>
+      <div class="action-buttons">
+        <button class="action pass" id="passBtn"><span>↗</span>PASS</button>
+        <button class="action shoot" id="shootBtn"><span>⚽</span>SHOOT</button>
+        <button class="action sprint" id="sprintBtn"><span>»</span>SPRINT</button>
+        <button class="action tackle" id="tackleBtn"><span>✦</span>TACKLE</button>
+      </div>
+    </section>
+    <footer>FIRST PLAYABLE BUILD • MORE FEATURES COMING</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
